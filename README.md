@@ -1,4 +1,6 @@
 # tradeNetwork ReadMe
+Data and analysis of work in the paper [Structural Change and Random Graph Models in Global Oil Trade Networks](https://arxiv.org/pdf/2608.28474).
+
 Joint work with Anthony Bonato, Vincent Luong and Kyne Santos.
 
 ## Notebooks
